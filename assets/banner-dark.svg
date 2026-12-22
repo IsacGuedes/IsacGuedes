@@ -1,0 +1,110 @@
+<svg width="860" height="230" viewBox="0 0 860 230" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Isac Guedes - Software Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="860" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="50%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(180 40) rotate(25) scale(340 190)">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(710 195) rotate(-18) scale(320 180)">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="glass" x1="28" y1="24" x2="832" y2="206" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.09"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.07"/>
+    </linearGradient>
+    <linearGradient id="border" x1="28" y1="24" x2="832" y2="206" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="accentText" x1="64" y1="70" x2="380" y2="115" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="65%" stop-color="#e0f2fe"/>
+      <stop offset="100%" stop-color="#93c5fd"/>
+    </linearGradient>
+    <pattern id="dots" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94a3b8" fill-opacity="0.16"/>
+    </pattern>
+    <clipPath id="cardClip">
+      <rect x="0" y="0" width="860" height="230" rx="18"/>
+    </clipPath>
+    <style>
+      .name { font: 800 38px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; letter-spacing: -0.02em; }
+      .handle { font: 600 14px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #38bdf8; }
+      .sub { font: 500 15.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; fill: #cbd5e1; }
+      .pill-text { font: 600 12px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #e2e8f0; }
+      .status-text { font: 600 11.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #a7f3d0; }
+      @keyframes pulseDot {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      .pulse { animation: pulseDot 2.4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <g clip-path="url(#cardClip)">
+    <rect width="860" height="230" fill="url(#bg)"/>
+    <rect width="860" height="230" fill="url(#dots)"/>
+    <rect width="860" height="230" fill="url(#glow1)"/>
+    <rect width="860" height="230" fill="url(#glow2)"/>
+
+    <!-- Inner Glass Card -->
+    <rect x="28" y="24" width="804" height="182" rx="16" fill="url(#glass)" stroke="url(#border)" stroke-width="1.2"/>
+
+    <!-- Top status badge -->
+    <rect x="58" y="46" width="150" height="26" rx="13" fill="#064e3b" fill-opacity="0.45" stroke="#34d399" stroke-opacity="0.38"/>
+    <circle cx="74" cy="59" r="4" fill="#34d399" class="pulse"/>
+    <text x="86" y="63" class="status-text">@IsacGuedes</text>
+
+    <!-- Main Heading -->
+    <text x="58" y="114" class="name" fill="url(#accentText)">Isac Guedes</text>
+    <text x="58" y="143" class="sub">Software Developer · Web Apps, Desktop UX &amp; Open Source</text>
+
+    <!-- Floating tech pills -->
+    <g transform="translate(58, 162)">
+      <rect x="0" y="0" width="96" height="26" rx="13" fill="#0f172a" fill-opacity="0.72" stroke="#38bdf8" stroke-opacity="0.35"/>
+      <text x="48" y="17" text-anchor="middle" class="pill-text">TypeScript</text>
+
+      <rect x="106" y="0" width="66" height="26" rx="13" fill="#0f172a" fill-opacity="0.72" stroke="#818cf8" stroke-opacity="0.35"/>
+      <text x="139" y="17" text-anchor="middle" class="pill-text">React</text>
+
+      <rect x="182" y="0" width="76" height="26" rx="13" fill="#0f172a" fill-opacity="0.72" stroke="#34d399" stroke-opacity="0.35"/>
+      <text x="220" y="17" text-anchor="middle" class="pill-text">Node.js</text>
+
+      <rect x="268" y="0" width="84" height="26" rx="13" fill="#0f172a" fill-opacity="0.72" stroke="#fbbf24" stroke-opacity="0.35"/>
+      <text x="310" y="17" text-anchor="middle" class="pill-text">Firebase</text>
+
+      <rect x="362" y="0" width="82" height="26" rx="13" fill="#0f172a" fill-opacity="0.72" stroke="#c084fc" stroke-opacity="0.35"/>
+      <text x="403" y="17" text-anchor="middle" class="pill-text">UI Craft</text>
+    </g>
+
+    <!-- Decorative code/window motif on right -->
+    <g transform="translate(612, 48)" opacity="0.92">
+      <rect x="0" y="0" width="192" height="134" rx="12" fill="#0b1120" fill-opacity="0.78" stroke="#ffffff" stroke-opacity="0.14"/>
+      <circle cx="16" cy="15" r="3.5" fill="#fb7185" fill-opacity="0.85"/>
+      <circle cx="28" cy="15" r="3.5" fill="#fbbf24" fill-opacity="0.85"/>
+      <circle cx="40" cy="15" r="3.5" fill="#34d399" fill-opacity="0.85"/>
+      <line x1="0" y1="28" x2="192" y2="28" stroke="#ffffff" stroke-opacity="0.08"/>
+
+      <rect x="16" y="42" width="54" height="7" rx="3.5" fill="#38bdf8" fill-opacity="0.78"/>
+      <rect x="76" y="42" width="76" height="7" rx="3.5" fill="#94a3b8" fill-opacity="0.38"/>
+
+      <rect x="28" y="59" width="42" height="7" rx="3.5" fill="#818cf8" fill-opacity="0.78"/>
+      <rect x="76" y="59" width="88" height="7" rx="3.5" fill="#e2e8f0" fill-opacity="0.28"/>
+
+      <rect x="28" y="76" width="66" height="7" rx="3.5" fill="#34d399" fill-opacity="0.72"/>
+      <rect x="100" y="76" width="50" height="7" rx="3.5" fill="#94a3b8" fill-opacity="0.32"/>
+
+      <rect x="28" y="93" width="48" height="7" rx="3.5" fill="#c084fc" fill-opacity="0.72"/>
+      <rect x="82" y="93" width="70" height="7" rx="3.5" fill="#38bdf8" fill-opacity="0.4"/>
+
+      <rect x="16" y="110" width="38" height="7" rx="3.5" fill="#94a3b8" fill-opacity="0.45"/>
+    </g>
+  </g>
+</svg>
